@@ -20,7 +20,7 @@
 </a>
 
 <a href="https://github.com/9saenghwalgwan/future-commerce-challenge">
-  <img src="./algosa-card.svg" width="100%" alt="ALGOSA 알고사 — 대화를 단계별 노드로 남기는 이해 지도와, 판매처별 청구 후 실제 부담을 비교하고 결제 직전에 멈추는 결정 보드 화면">
+  <img src="./algosa-card.png" width="100%" alt="ALGOSA 알고사 — 질문에서 이해 지도, 결정 보드를 거쳐 결제 직전에 멈추는 흐름과, 판매처별 청구 후 실제 부담을 비교하는 결정 보드 시연 화면">
 </a>
 
 ## 👥 대원
