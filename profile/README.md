@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="100%" alt="9생활관 — 생활관에서 시작해, 끝까지 동작하는 서비스를 만듭니다. 작전 기록 OP-01: 济州绿巴 제주 그린버스, 2026 제주 환경 해커톤 최우수상">
+  <img src="./banner.png" width="100%" alt="9생활관 — 생활관에서 시작해, 끝까지 동작하는 서비스를 만듭니다. 작전 기록 OP-01: 济州绿巴 제주 그린버스, 2026 제주 환경 해커톤 최우수상. OP-02: ALGOSA 알고사, Future Commerce Challenge 2026 참가. 다음 작전 OP-03 준비 중">
 </p>
 
 <p align="center">
