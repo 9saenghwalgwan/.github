@@ -23,7 +23,7 @@
   <img src="./algosa-card.svg" width="100%" alt="ALGOSA 알고사 — 대화를 단계별 노드로 남기는 이해 지도와, 판매처별 청구 후 실제 부담을 비교하고 결제 직전에 멈추는 결정 보드 화면">
 </a>
 
-## 🪖 대원
+## 👥 대원
 
 <table>
   <tr>
@@ -54,4 +54,4 @@
 ![Docker](https://img.shields.io/badge/Docker-4A5532?style=flat-square&logo=docker&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-4A5532?style=flat-square&logo=render&logoColor=white)
 
-<p align="center"><sub>🪖 점호 전까지 배포 완료.</sub></p>
+<p align="center"><sub>🌙 점호 전까지 배포 완료.</sub></p>
