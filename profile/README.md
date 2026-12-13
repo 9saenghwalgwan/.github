@@ -37,14 +37,14 @@
       <sub>@NewCodes7</sub><br>
       <sub><code>OP‑01</code></sub> 서버 · 경로 탐색 · LLM 챗봇 · 위챗 연동 · 배포<br>
       <sub><code>OP‑02</code></sub> 결정 보드 프로토타입 · 아이디어 통합·PRD · 에이전트 결제 프로토콜 조사 · 정적 덱 · 회고<br>
-      <sub><code>OP‑03</code></sub> 검수 엔진(코드 → Jev → LLM 판정) · 검토함·수정요청서 · MCP 서버 · Railway 배포 · 채널 지도 조사 · 발표 덱·대본
+      <sub><code>OP‑03</code></sub> 아이디어 제시 · 문제 정의 · 검수 엔진 설계·구현(코드 → Jev → LLM 판정, 함께) · 검토함·수정요청서 · MCP 서버 · Railway 배포 · 채널 지도 조사 · 발표 덱·대본
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/qonehan"><img src="https://github.com/qonehan.png?size=160" width="96" alt="qonehan 프로필 사진"><br><b>한규원</b></a><br>
       <sub>@qonehan</sub><br>
       <sub><code>OP‑01</code></sub> 데이터 조사 · 위챗 챗봇 프로토타입 · 버스 접근성 분석 · 발표 자료<br>
       <sub><code>OP‑02</code></sub> '이해' 컨셉 · 이해 지도 그래프 · 인터랙티브 발표(제출본) · KVM 구매 기록 정리<br>
-      <sub><code>OP‑03</code></sub> 빨간 펜(비짓서울 화면 위 검수 표시) · 언어판 나란히 보기 · 검수 결과 원그래프 · 비짓서울 API·MCP 조사 · 검수 알고리즘 장표·인포그래픽
+      <sub><code>OP‑03</code></sub> 검수 엔진 설계·구현(함께) · 빨간 펜(비짓서울 화면 위 검수 표시) · 언어판 나란히 보기 · 검수 결과 원그래프 · 비짓서울 API·MCP 조사 · 검수 알고리즘 장표·인포그래픽
     </td>
   </tr>
 </table>
