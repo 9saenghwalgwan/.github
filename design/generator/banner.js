@@ -1,6 +1,6 @@
 // 9생활관 org 배너 렌더러 (2560×800 PNG)
-// 바탕(assets/banner-base.png)에는 인식표·타이틀·태그라인·MISSION LOG 라벨·위장 무늬만 있다.
-// 트랙과 노드는 config.ops / config.next로 그린다. 수치는 2026-11-16 원본 배너에서 잰 값.
+// 바탕(assets/banner-base.png)에는 인식표·타이틀·MISSION LOG 라벨·위장 무늬만 있다.
+// 태그라인은 config.tagline, 트랙과 노드는 config.ops / config.next로 그린다. 수치는 2026-11-16 원본 배너에서 잰 값.
 // 사용: renderBanner(canvas, config, { base: banner-base.png, stamp: stamp-complete.png }) → 경고 목록
 (function (root) {
   const B = {
@@ -12,6 +12,7 @@
     title: '#EFEAD8', note: '#C8BE96', code: '#9FA585',
     font: '"Noto Sans KR", sans-serif',
     stamp: { w: 315, h: 149, dx: 480, y: 444 },
+    tagline: { x: 472, y: 398, size: 45.5, maxW: 1520 },   // 색은 note. 제목 '9생활관' 아래, 오른쪽 위장 무늬 앞까지
   };
 
   // 한자(중국어 간체 포함)는 Noto Sans KR에 없는 글자가 있어 SC 글꼴로 따로 그린다.
@@ -53,6 +54,12 @@
     const n = cfg.ops.length + 1;
     const xs = Array.from({ length: n }, (_, i) => B.x0 + (B.x1 - B.x0) * i / (n - 1));
     const warnings = [];
+
+    if (cfg.tagline) {
+      x.textAlign = 'left'; x.letterSpacing = '0px'; x.fillStyle = B.note;
+      const tw = fillMixed(x, cfg.tagline, B.tagline.x, B.tagline.y, 400, B.tagline.size, 'left');
+      if (tw > B.tagline.maxW) warnings.push('태그라인이 깁니다 (' + Math.round(tw) + 'px > ' + B.tagline.maxW + 'px). 줄이세요.');
+    }
 
     // 트랙: 완료한 작전끼리는 금색 실선, 마지막 완료 → 다음 작전은 점선
     for (let i = 0; i < n - 1; i++) {
