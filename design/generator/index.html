@@ -64,22 +64,23 @@
   let shot = null;
 
   document.getElementById('cardCfg').value = JSON.stringify({
-    slug: 'algosa',
+    slug: 'kkachibal',
     device: 'monitor',
-    badge: { icon: 'cart', text: 'Future Commerce Challenge 2026 참가' },
-    title: 'ALGOSA',
-    subtitle: '알고사',
-    description: ['내 환경에 맞는지, 진짜 가격은 얼마인지', '알고 사도록 돕는 AI 쇼핑 에이전트'],
-    chips: ['이해 지도', '결정 보드', '결제 직전 멈춤'],
-    steps: ['질문', '이해 지도', '결정 보드', '결제는 내가'],
+    badge: { icon: 'trophy', text: '2026 서울관광 프롬프톤 우수상' },
+    title: '까치발',
+    subtitle: '서울관광 데이터 큐레이터',
+    description: ['비짓서울 관광 정보를 공식 출처와 대조해', '고칠 정보를 근거와 함께 골라 주는 에이전트'],
+    chips: ['공식 출처 대조', '검토함', '수정요청서'],
+    steps: ['DB 검수', '콘텐츠 검수', '결과 통합', '게시는 사람이'],
   }, null, 2);
 
   document.getElementById('bannerCfg').value = JSON.stringify({
     ops: [
       { code: 'OP-01', title: '济州绿巴 · 제주 그린버스', note: '2026 제주 환경 해커톤 최우수상', stamp: true },
-      { code: 'OP-02', title: 'ALGOSA · 알고사', note: 'Future Commerce Challenge 2026 참가' },
+      { code: 'OP-02', title: 'ALGOSA · 알고사', note: 'FCC 2026 참가' },
+      { code: 'OP-03', title: '까치발', note: '서울관광 프롬프톤 우수상', stamp: true },
     ],
-    next: { code: 'OP-03', title: '다음 작전', note: '준비 중' },
+    next: { code: 'OP-04', title: '다음 작전', note: '준비 중' },
   }, null, 2);
 
   document.getElementById('shot').addEventListener('change', async (e) => {
