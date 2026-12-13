@@ -9,12 +9,12 @@
 
 ## 🎖️ 작전 기록
 
-| 작전 | 프로젝트 | 결과 |
-| :--: | :-- | :-- |
-| `OP‑01` | **[济州绿巴 · 제주 그린버스](https://github.com/9saenghwalgwan/jeju-greenbus)**<br>중국인 개별 관광객이 렌터카·택시 대신 버스로 제주를 여행하도록 돕는 중국어 길찾기 서비스<br><sub>웹 지도 · 위챗 공식계정 챗봇 · 위챗 미니프로그램</sub> | 🏆 **2026 제주 환경 해커톤 최우수상**<br><sub>상금 70만 원 · 2026.11.03 – 11.04</sub> |
-| `OP‑02` | **[ALGOSA · 알고사](https://github.com/9saenghwalgwan/future-commerce-challenge)**<br>내 사용 환경에 맞는지, 내 결제 조건에서의 진짜 가격은 얼마인지 알고 사도록 돕는 AI 쇼핑 에이전트 아이디어<br><sub>이해 지도 · 결정 보드 · 인터랙티브 발표</sub> | 🛒 **Future Commerce Challenge 2026 참가**<br><sub>Track A. Future Shopping Experience · 2026.11.22</sub> |
-| `OP‑03` | **[까치발 · 서울관광 데이터 큐레이터](https://github.com/9saenghwalgwan/seoul-tourism-prompt-thon-9saenghwalgwan)**<br>비짓서울 관광 정보와 재단 채널 콘텐츠를 공식 출처와 대조해, 고칠 정보와 새로 알릴 정보를 근거와 함께 골라 주는 재단 실무자용 에이전트<br><sub>검토함 · 수정요청서 · 원고 검수 · MCP 서버</sub> | 🏆 **2026 서울관광 프롬프톤 우수상**<br><sub>상금 300만 원 · Track 2. 서울관광 데이터의 재발견 · 2026.12.11 – 12.12</sub> |
-| `OP‑04` | 다음 작전 준비 중 | — |
+| 작전 | 날짜 | 프로젝트 | 결과 |
+| :--: | :--: | :-- | :-- |
+| `OP‑01` | 2026.11.03⁠–⁠04 | **[济州绿巴 · 제주 그린버스](https://github.com/9saenghwalgwan/jeju-greenbus)**<br>중국인 개별 관광객이 렌터카·택시 대신 버스로 제주를 여행하도록 돕는 중국어 길찾기 서비스<br><sub>웹 지도 · 위챗 공식계정 챗봇 · 위챗 미니프로그램</sub> | 🏆 **[2026 제주 환경 해커톤](https://www.snu.ac.kr/snunow/events?bbsidx=177566&md=v) 최우수상**<br><sub>상금 70만 원 · 서울대 빅데이터 혁신융합대학사업단 주최, 제주의 환경·생태 문제를 AI와 데이터로 푸는 해커톤</sub> |
+| `OP‑02` | 2026.11.22 | **[ALGOSA · 알고사](https://github.com/9saenghwalgwan/future-commerce-challenge)**<br>내 사용 환경에 맞는지, 내 결제 조건에서의 진짜 가격은 얼마인지 알고 사도록 돕는 AI 쇼핑 에이전트 아이디어<br><sub>이해 지도 · 결정 보드 · 인터랙티브 발표</sub> | 🛒 **[Future Commerce Challenge 2026](https://luma.com/tle6unnl) 참가**<br><sub>Track A. Future Shopping Experience · AI 에이전트가 대신 쇼핑하는 경험을 제안하는 아이디어톤</sub> |
+| `OP‑03` | 2026.12.11⁠–⁠12 | **[까치발 · 서울관광 데이터 큐레이터](https://github.com/9saenghwalgwan/seoul-tourism-prompt-thon-9saenghwalgwan)**<br>비짓서울 관광 정보와 재단 채널 콘텐츠를 공식 출처와 대조해, 고칠 정보와 새로 알릴 정보를 근거와 함께 골라 주는 재단 실무자용 에이전트<br><sub>검토함 · 수정요청서 · 원고 검수 · MCP 서버</sub> | 🏆 **[2026 서울관광 프롬프톤](https://prompt2026.sto.or.kr/) 우수상**<br><sub>상금 300만 원 · 서울관광재단 주최 · Track 2. 서울관광 데이터의 재발견</sub> |
+| `OP‑04` | — | 다음 작전 준비 중 | — |
 
 <a href="https://github.com/9saenghwalgwan/jeju-greenbus">
   <img src="./greenbus-card.png" width="100%" alt="济州绿巴 제주 그린버스 — 경로 비교, 탈 버스의 실시간 위치, 도착 알림 화면">
