@@ -17,7 +17,7 @@
 | :--: | :--: | :-- | :-- | :-- |
 | `OP‑01` | 2026.11.03⁠–⁠04 | **[济州绿巴 · 제주 그린버스](https://github.com/9saenghwalgwan/jeju-greenbus)**<br>중국인 개별 관광객이 렌터카·택시 대신 버스로 제주를 여행하도록 돕는 중국어 길찾기 서비스<br><sub>웹 지도 · 위챗 공식계정 챗봇 · 위챗 미니프로그램</sub> | 서울대학교 빅데이터혁신융합대학사업단<br><sub>후원 제주특별자치도 · 협력 (재)지구와사람</sub> | 🏆 **[2026 제⁠주 환⁠경 해⁠커⁠톤](https://www.snu.ac.kr/snunow/events?bbsidx=177566&md=v) 최⁠우⁠수⁠상**<br><sub>상금 70만 원 · 제주의 환경·생태 문제를 AI와 데이터로 푸는 해커톤</sub><br><a href="./greenbus-award.jpg"><img src="./greenbus-award.jpg" width="240" alt="2026 제주 환경 해커톤 최우수상 상장 보드. 재단법인 지구와사람 이사장상"></a> |
 | `OP‑02` | 2026.11.22 | **[ALGOSA · 알고사](https://github.com/9saenghwalgwan/future-commerce-challenge)**<br>내 사용 환경에 맞는지, 내 결제 조건에서의 진짜 가격은 얼마인지 알고 사도록 돕는 AI 쇼핑 에이전트 아이디어<br><sub>이해 지도 · 결정 보드 · 인터랙티브 발표</sub> | INF · INF CryptoLab | 🛒 **[Future Commerce Challenge 2026](https://luma.com/tle6unnl) 참⁠가**<br><sub>Track A. Future Shopping Experience · AI 에이전트가 대신 쇼핑하는 경험을 제안하는 아이디어톤</sub> |
-| `OP‑03` | 2026.12.11⁠–⁠12 | **[까치발 · 서울관광 데이터 큐레이터](https://github.com/9saenghwalgwan/seoul-tourism-prompt-thon-9saenghwalgwan)**<br>비짓서울 관광 정보와 재단 채널 콘텐츠를 공식 출처와 대조해, 고칠 정보와 새로 알릴 정보를 근거와 함께 골라 주는 재단 실무자용 에이전트<br><sub>검토함 · 수정요청서 · 원고 검수 · MCP 서버</sub> | 서울관광재단 | 🏆 **[2026 서⁠울⁠관⁠광 프⁠롬⁠프⁠톤](https://prompt2026.sto.or.kr/) 우⁠수⁠상**<br><sub>상금 300만 원 · Track 2. 서울관광 데이터의 재발견</sub><br><a href="./kkachibal-award.jpg"><img src="./kkachibal-award.jpg" width="240" alt="2026 서울관광 프롬프톤 우수상 3,000,000원 보드와 김상혁·한규원의 참가자 명찰, 엄지를 든 두 손"></a> |
+| `OP‑03` | 2026.12.11⁠–⁠12 | **까치발 · 서울관광 데이터 큐레이터**<br>비짓서울 관광 정보와 재단 채널 콘텐츠를 공식 출처와 대조해, 고칠 정보와 새로 알릴 정보를 근거와 함께 골라 주는 재단 실무자용 에이전트<br><sub>검토함 · 수정요청서 · 원고 검수 · MCP 서버</sub><br><sub>🔒 서울관광재단이 인수 중인 프로그램이라 저장소는 비공개입니다.</sub> | 서울관광재단 | 🏆 **[2026 서⁠울⁠관⁠광 프⁠롬⁠프⁠톤](https://prompt2026.sto.or.kr/) 우⁠수⁠상**<br><sub>상금 300만 원 · Track 2. 서울관광 데이터의 재발견</sub><br><a href="./kkachibal-award.jpg"><img src="./kkachibal-award.jpg" width="240" alt="2026 서울관광 프롬프톤 우수상 3,000,000원 보드와 김상혁·한규원의 참가자 명찰, 엄지를 든 두 손"></a> |
 | `OP‑04` | — | 다음 작전 준비 중 | — | — |
 
 <a href="https://github.com/9saenghwalgwan/jeju-greenbus">
@@ -28,9 +28,7 @@
   <img src="./algosa-card.png" width="100%" alt="ALGOSA 알고사 — 질문에서 이해 지도, 결정 보드를 거쳐 결제 직전에 멈추는 흐름과, 판매처별 청구 후 실제 부담을 비교하는 결정 보드 시연 화면">
 </a>
 
-<a href="https://github.com/9saenghwalgwan/seoul-tourism-prompt-thon-9saenghwalgwan">
-  <img src="./kkachibal-card.png" width="100%" alt="까치발 서울관광 데이터 큐레이터 — DB 검수, 콘텐츠 검수, 결과 통합을 거쳐 게시는 사람이 하는 흐름과, 비짓서울 교통 안내 7개 언어판의 지하철 요금(공식 1,550원, 게시 1,400원)을 공식 출처와 나란히 보여 주는 검토함 시연 화면">
-</a>
+<img src="./kkachibal-card.png" width="100%" alt="까치발 서울관광 데이터 큐레이터 — DB 검수, 콘텐츠 검수, 결과 통합을 거쳐 게시는 사람이 하는 흐름과, 비짓서울 교통 안내 7개 언어판의 지하철 요금(공식 1,550원, 게시 1,400원)을 공식 출처와 나란히 보여 주는 검토함 시연 화면">
 
 ## 👥 대원
 
