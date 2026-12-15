@@ -1,3 +1,5 @@
+<p align="center"><b>한국어</b> | <a href="https://github.com/9saenghwalgwan/.github/blob/main/profile/README.en.md">English</a></p>
+
 <p align="center">
   <img src="./banner.png" width="100%" alt="9생활관 — 생활관에서 만난 선임과 후임의 열정 넘치는 개발 기록. 작전 기록 OP-01: 济州绿巴 제주 그린버스, 2026 제주 환경 해커톤 최우수상. OP-02: ALGOSA 알고사, Future Commerce Challenge 2026 참가. OP-03: 까치발, 2026 서울관광 프롬프톤 우수상. 다음 작전 OP-04 준비 중">
 </p>
@@ -6,6 +8,8 @@
   <b>9생활관</b>은 군대에서 만난 선임과 후임이 꾸린 개발팀입니다.<br>
   문제를 데이터로 확인하고, 주어진 시간 안에 실제로 동작하는 서비스까지 만듭니다.
 </p>
+
+<p align="center"><sub>“Barracks Room 9” is a dev team of two who met during military service in South Korea. <a href="https://github.com/9saenghwalgwan/.github/blob/main/profile/README.en.md">Read in English →</a></sub></p>
 
 ## 🎖️ 작전 기록
 

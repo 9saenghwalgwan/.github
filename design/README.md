@@ -113,6 +113,11 @@ org 프로필(`profile/`)에 올라가는 이미지는 모두 이 규칙과 생�
    - 대원 표의 역할을 갱신한다.
 6. 프로필 페이지를 열어 확인한다. Windows에서 이모지가 네모로 보이지 않는지도 본다(🪖처럼 Emoji 13 이후 글자는 Windows 10에서 깨진다).
 
+7. 영어판도 맞춘다. 한국어 이미지를 main에 올린 **다음에** [`generator/en.html`](generator/en.html)의 `CARDS`·`BANNER`를 고치고 열어 `banner.en.png`, `<slug>-card.en.png`를 저장한 뒤 `profile/README.en.md`를 고친다.
+   - 기기 화면은 한국어 카드에서 그대로 가져오고 왼쪽 글만 다시 그린다. 시연 화면 속 글은 번역하지 않는다.
+   - 배지·설명·칩은 x 610을 넘지 않게 줄인다(기기가 620에서 시작). 긴 제목만 `titleSize`로 줄일 수 있다.
+   - 상 이름: 최우수상 = Top Excellence Award, 우수상 = Excellence Award.
+
 ## 7. 하지 말 것
 
 - 카드마다 배치나 글자 크기를 바꾸지 않는다. 바꿀 거면 `card.js`를 고치고 모든 카드를 다시 뽑는다.

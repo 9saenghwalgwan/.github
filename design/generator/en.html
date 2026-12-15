@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9생활관 에셋 생성기 (영어판)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Sans+SC:wght@700;900&display=block" rel="stylesheet">
+<style>
+  body { margin:0; background:#14261E; color:#F7F5EE; font:15px/1.5 "Noto Sans KR", sans-serif; }
+  main { max-width:1100px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  p { color:#B9C7BD; margin:0 0 24px; }
+  figure { margin:0 0 28px; }
+  canvas { width:100%; height:auto; display:block; border-radius:8px; background:#000; }
+  button { background:#D9661F; color:#fff; border:0; border-radius:8px; padding:9px 14px; margin-top:10px; font:700 14px "Noto Sans KR", sans-serif; cursor:pointer; }
+  .warn { color:#F2A36B; white-space:pre-line; }
+</style>
+</head>
+<body>
+<main>
+  <h1>9생활관 에셋 생성기 (영어판)</h1>
+  <p>한국어 카드를 먼저 올린 뒤 연다. 카드의 기기 화면은 main 브랜치의 한국어 카드에서 가져오고, 글은 아래 <code>CARDS</code>·<code>BANNER</code>에서 고친다.</p>
+  <div id="warn" class="warn"></div>
+  <div id="out"></div>
+</main>
+
+<script src="card.js"></script>
+<script src="banner.js"></script>
+<script>
+  const BANNER = {
+    tagline: 'A senior and a junior who met in the barracks, building with passion',
+    gloss: '“Barracks Room 9”',
+    ops: [
+      { code: 'OP-01', title: '济州绿巴 · Jeju Green Bus', note: 'Jeju Top Excellence Award', stamp: true },
+      { code: 'OP-02', title: 'ALGOSA', note: 'FCC 2026, participant' },
+      { code: 'OP-03', title: 'Kkachibal', note: 'Seoul Excellence Award', stamp: true },
+    ],
+    next: { code: 'OP-04', title: 'Next up', note: 'Standby' },
+  };
+
+  const CARDS = [
+    {
+      slug: 'greenbus',
+      badge: { icon: 'trophy', text: '2026 Jeju Hackathon Top Excellence Award' },
+      title: '济州绿巴', subtitle: 'Jeju Green Bus',
+      description: ['Bus directions in Chinese, so travelers can', 'explore Jeju without a rental car or taxi'],
+      chips: ['Web map', 'WeChat chatbot', 'Mini Program'],
+      steps: ['Airport', 'Hamdeok', 'Gimnyeong', 'Seongsan'],
+    },
+    {
+      slug: 'algosa',
+      badge: { icon: 'cart', text: 'Future Commerce Challenge 2026 Entry' },
+      title: 'ALGOSA', subtitle: 'Know before you buy',
+      description: ['An AI shopping agent that checks if it fits', 'your setup and what you’ll really pay'],
+      chips: ['Understanding map', 'Decision board', 'No auto-pay'],
+      steps: ['Ask', 'Understand', 'Decide', 'You pay'],
+    },
+    {
+      slug: 'kkachibal',
+      badge: { icon: 'trophy', text: 'Seoul Prompt-thon Excellence Award' },
+      title: 'Kkachibal', titleSize: 92, subtitle: 'Seoul Tourism Data Curator',
+      description: ['An agent that checks Visit Seoul against', 'official sources and shows what to fix and why'],
+      chips: ['Source checks', 'Review inbox', 'Fix requests'],
+      steps: ['Check DB', 'Check content', 'Merge', 'People publish'],
+    },
+  ];
+
+  // '임무 완료' 도장의 영어판. 크기·기울기·색은 assets/stamp-complete.png에 맞췄다.
+  function stamp() {
+    const c = document.createElement('canvas'); c.width = 315; c.height = 149;
+    const x = c.getContext('2d');
+    x.translate(158, 75); x.rotate(-9.2 * Math.PI / 180);
+    x.strokeStyle = x.fillStyle = '#BB422D'; x.lineWidth = 8;
+    x.beginPath(); x.roundRect(-141, -42, 282, 84, 9); x.stroke();
+    x.font = '400 38px "Black Ops One"'; x.textAlign = 'center'; x.letterSpacing = '3px';
+    x.fillText('COMPLETE', 1.5, 14);
+    return c;
+  }
+
+  const RAW = 'https://raw.githubusercontent.com/9saenghwalgwan/.github/main/';
+  const load = (src) => new Promise((ok, no) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => ok(i); i.onerror = no; i.src = src; });
+
+  function slot(name) {
+    const f = document.createElement('figure'), c = document.createElement('canvas'), b = document.createElement('button');
+    c.id = name; b.textContent = name + ' 저장';
+    b.onclick = () => c.toBlob((blob) => { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click(); }, 'image/png');
+    f.append(c, b); document.getElementById('out').append(f); return c;
+  }
+
+  window.ready = (async () => {
+    await Promise.all([
+      ...[400, 500, 700, 900].map((w) => document.fonts.load(w + ' 40px "Noto Sans KR"', 'Aa·’“”')),
+      ...[700, 900].map((w) => document.fonts.load(w + ' 40px "Noto Sans SC"', '济州绿巴')),
+      document.fonts.load('400 42px "Black Ops One"', 'COMPLETE'),
+    ]);
+    const warn = NineBanner.renderBanner(slot('banner.en.png'), BANNER, { base: await load(RAW + 'design/assets/banner-base.png'), stamp: stamp() });
+    document.getElementById('warn').textContent = warn.join('\n');
+    for (const card of CARDS) NineCard.renderCard(slot(card.slug + '-card.en.png'), card, { underlay: await load(RAW + 'profile/' + card.slug + '-card.png') });
+    return warn;
+  })();
+</script>
+</body>
+</html>

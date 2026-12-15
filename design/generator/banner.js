@@ -13,6 +13,7 @@
     font: '"Noto Sans KR", sans-serif',
     stamp: { w: 315, h: 149, dx: 480, y: 444 },
     tagline: { x: 472, y: 398, size: 45.5, maxW: 1520 },   // 색은 note. 제목 '9생활관' 아래, 오른쪽 위장 무늬 앞까지
+    gloss: { x: 1144, y: 281, size: 60 },
   };
 
   // 한자(중국어 간체 포함)는 Noto Sans KR에 없는 글자가 있어 SC 글꼴로 따로 그린다.
@@ -60,6 +61,9 @@
       const tw = fillMixed(x, cfg.tagline, B.tagline.x, B.tagline.y, 400, B.tagline.size, 'left');
       if (tw > B.tagline.maxW) warnings.push('태그라인이 깁니다 (' + Math.round(tw) + 'px > ' + B.tagline.maxW + 'px). 줄이세요.');
     }
+
+    // 번역 배너용: 제목 '9생활관' 오른쪽에 뜻을 적는다
+    if (cfg.gloss) { x.fillStyle = B.note; fillMixed(x, cfg.gloss, B.gloss.x, B.gloss.y, 700, B.gloss.size, 'left'); }
 
     // 트랙: 완료한 작전끼리는 금색 실선, 마지막 완료 → 다음 작전은 점선
     for (let i = 0; i < n - 1; i++) {

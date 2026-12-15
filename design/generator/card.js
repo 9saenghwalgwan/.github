@@ -112,6 +112,12 @@
     x.restore();
   }
 
+  // 번역 카드용: 이미 만든 카드(underlay)에서 글이 없는 오른쪽(기기·팀 마크)만 가져온다. 왼쪽 글은 새로 그린다.
+  function drawUnderlay(x, img) {
+    x.drawImage(img, 546, 0, 734, 546, 546, 0, 734, 546);
+    x.drawImage(img, 692, 546, 588, 94, 692, 546, 588, 94);   // 타임라인 마지막 라벨(x 688까지)은 뺀다
+  }
+
   function renderCard(canvas, cfg, assets = {}) {
     canvas.width = T.W; canvas.height = T.H;
     const x = canvas.getContext('2d');
@@ -119,10 +125,11 @@
     x.fillStyle = T.bg; x.fillRect(0, 0, T.W, T.H);
 
     if (cfg.device === 'monitor') drawMonitor(x, assets.screen);
+    else if (assets.underlay) drawUnderlay(x, assets.underlay);
 
     drawBadge(x, cfg.badge);
     x.fillStyle = T.cream;
-    fillMixed(x, cfg.title, 80, 248, 900, 105);
+    fillMixed(x, cfg.title, 80, 248, 900, cfg.titleSize || 105);   // titleSize는 번역 카드에서 긴 제목이 기기에 닿을 때만
     fillMixed(x, cfg.subtitle, 80, 308, 700, 37);
     x.fillStyle = T.sage; x.font = '400 23.7px ' + T.font;
     cfg.description.slice(0, 2).forEach((l, i) => x.fillText(l, 80, 365 + 38 * i));
