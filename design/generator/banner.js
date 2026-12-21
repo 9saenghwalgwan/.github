@@ -11,7 +11,7 @@
     muted: '#6E7656',                    // 점선, 빈 마름모
     title: '#EFEAD8', note: '#C8BE96', code: '#9FA585',
     font: '"Noto Sans KR", sans-serif',
-    stamp: { w: 315, h: 149, dx: 480, y: 444 },
+    stamp: { w: 315, h: 149, x: 535, y: 416 },   // '임무 완료' 도장은 하나만, MISSION LOG 라벨 바로 오른쪽
     tagline: { x: 472, y: 398, size: 45.5, maxW: 1520 },   // 색은 note. 제목 '9생활관' 아래, 오른쪽 위장 무늬 앞까지
     gloss: { x: 1144, y: 281, size: 60 },
   };
@@ -80,12 +80,9 @@
       const end = Math.max(cx + 1 + tw, codeLine(x, op.code, op.note, cx + 1, 764, 'left'));
       const limit = (i + 1 < n - 1) ? xs[i + 1] - 60 : xs[i + 1] - 200;
       if (end > limit) warnings.push(op.code + ' 글자가 다음 노드와 겹칩니다 (' + Math.round(end) + ' > ' + Math.round(limit) + '). note를 줄이세요.');
-      if (op.stamp && assets.stamp) {
-        let sx = cx + B.stamp.dx;
-        sx = Math.min(sx, xs[i + 1] - 70 - B.stamp.w);
-        x.drawImage(assets.stamp, sx, B.stamp.y);
-      }
     });
+
+    if (cfg.stamp && assets.stamp) x.drawImage(assets.stamp, B.stamp.x, B.stamp.y);
 
     // 다음 작전: 빈 마름모 + 가운데 정렬 라벨
     const cx = xs[n - 1];
