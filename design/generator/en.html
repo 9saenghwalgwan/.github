@@ -33,11 +33,12 @@
     tagline: 'A senior and a junior who met in the barracks, building with passion',
     gloss: '“Barracks Room 9”',
     ops: [
-      { code: 'OP-01', title: '济州绿巴 · Jeju Green Bus', note: 'Jeju Top Excellence Award', stamp: true },
-      { code: 'OP-02', title: 'ALGOSA', note: 'FCC 2026, participant' },
-      { code: 'OP-03', title: 'Kkachibal', note: 'Seoul Excellence Award', stamp: true },
+      { code: 'OP-01', title: '济州绿巴 · Green Bus', note: 'Top Excellence' },
+      { code: 'OP-02', title: 'ALGOSA', note: 'FCC 2026 entry' },
+      { code: 'OP-03', title: 'Kkachibal', note: 'Excellence Award', stamp: true },
+      { code: 'OP-04', title: 'Alley Lights', note: 'Finalist' },
     ],
-    next: { code: 'OP-04', title: 'Next up', note: 'Standby' },
+    next: { code: 'OP-05', title: 'Next up', note: 'Standby' },
   };
 
   const CARDS = [
@@ -64,6 +65,14 @@
       description: ['An agent that checks Visit Seoul against', 'official sources and shows what to fix and why'],
       chips: ['Source checks', 'Review inbox', 'Fix requests'],
       steps: ['Check DB', 'Check content', 'Merge', 'People publish'],
+    },
+    {
+      slug: 'golmok',
+      badge: { icon: 'flag', text: 'Seoul Night Economy Hackathon Finalist' },
+      title: 'Alley Lights', titleSize: 88, subtitle: 'Golmok Jeomdeung',
+      description: ['Fans wait together for a shop’s game-day', 'promise, then stop by after the game'],
+      chips: ['Game promises', 'Profit check', 'QR check-in'],
+      steps: ['Join', 'Watch together', 'Confirm visit', 'QR check-in'],
     },
   ];
 
